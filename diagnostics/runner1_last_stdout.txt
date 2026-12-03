@@ -1,7 +1,7 @@
 {
-  "mode": "mid",
+  "mode": "preclose",
   "action": "published",
   "session_date_us": "2026-12-03",
-  "qualified_count": 382,
-  "union_count": 382
+  "qualified_count": 383,
+  "union_count": 383
 }
