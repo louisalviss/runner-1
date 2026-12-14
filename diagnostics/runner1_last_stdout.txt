@@ -1,0 +1,7 @@
+{
+  "mode": "preclose",
+  "action": "published",
+  "session_date_us": "2026-12-14",
+  "qualified_count": 355,
+  "union_count": 355
+}
