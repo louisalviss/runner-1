@@ -1,0 +1,7 @@
+{
+  "mode": "main",
+  "action": "published",
+  "session_date_us": "2026-12-17",
+  "qualified_count": 354,
+  "union_count": 354
+}
