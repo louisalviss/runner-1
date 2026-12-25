@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T02:35:05.606258+00:00",
+  "at": "2026-12-25T02:31:39.221559+00:00",
   "session_date_us": "2026-12-23",
   "fetch_failures": {
     "AAL": "no 3m bars returned",
@@ -723,7 +723,8 @@
     "WULF": null,
     "XEL": null,
     "XOM": null,
-    "XYZ": null
+    "XYZ": null,
+    "ZS": "2026-12-24"
   },
   "insufficient": [
     "AAL",
